@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="知页复习软件安装包下载：安卓 APK 与 Windows 安装版、免安装版。">
+  <title>知页 · 下载</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4efe4;
+      --panel: #fffdf7;
+      --ink: #1e2b23;
+      --muted: #5d6a60;
+      --line: #ded5c4;
+      --green: #2e5a40;
+      --green-dark: #234632;
+      --green-ink: #ffffff;
+      --soft: #e8f1e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101712;
+        --panel: #172019;
+        --ink: #e7efe6;
+        --muted: #a8b5a8;
+        --line: #2c3b2f;
+        --green: #8fc9a2;
+        --green-dark: #a8d9b8;
+        --green-ink: #112017;
+        --soft: #1e2b21;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top left, var(--soft), transparent 46%), var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      line-height: 1.6;
+    }
+    .page { width: min(980px, calc(100% - 32px)); margin: 0 auto; padding: 44px 0 30px; }
+    header { display: flex; align-items: center; gap: 14px; margin-bottom: 42px; }
+    .logo {
+      width: 52px; height: 52px; border-radius: 16px;
+      display: grid; place-items: center;
+      background: var(--green); color: var(--green-ink);
+      font-weight: 800; font-size: 25px; letter-spacing: -1px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+    }
+    .brand h1 { font-size: 24px; margin: 0; letter-spacing: 0.04em; }
+    .brand p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--green); letter-spacing: 0.08em; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .hero h2 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; letter-spacing: -0.02em; margin: 14px 0 12px; }
+    .hero p { font-size: 17px; color: var(--muted); max-width: 620px; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 32px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 24px; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.07); position: relative; }
+    .card .os { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); }
+    .card h3 { margin: 4px 0; font-size: 23px; }
+    .card .meta { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+    .card .recommend { display: none; position: absolute; top: 18px; right: 18px; font-size: 12px; font-weight: 700; color: var(--green); background: var(--soft); padding: 3px 9px; border-radius: 999px; }
+    .card.recommended .recommend { display: inline-block; }
+    .button { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 13px 16px; border-radius: 12px; background: var(--green); color: var(--green-ink); font-weight: 700; text-decoration: none; transition: background 0.18s ease, transform 0.18s ease; }
+    .button:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .button:focus-visible, a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+    .button .arrow { font-size: 18px; line-height: 1; }
+    .portable { margin: 12px 0 0; font-size: 14px; }
+    .portable a { color: var(--green); font-weight: 600; text-underline-offset: 3px; }
+    .hint { margin-top: 14px; padding-top: 13px; border-top: 1px dashed var(--line); color: var(--muted); font-size: 13px; }
+    .hint summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+    .hint p { margin: 8px 0 0; }
+    .notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+    .note { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 19px 22px; }
+    .note h3 { margin: 0 0 6px; font-size: 16px; }
+    .note p { margin: 0; color: var(--muted); font-size: 14px; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    footer a { color: var(--green); font-weight: 600; text-underline-offset: 3px; }
+    @media (max-width: 720px) {
+      .page { padding-top: 28px; }
+      header { margin-bottom: 30px; }
+      .cards, .notes { grid-template-columns: 1fr; }
+      .card { padding: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="logo" aria-hidden="true">知</div>
+      <div class="brand">
+        <h1>知页</h1>
+        <p>把读过的，变成会的。</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span><span class="version-label">最新版</span></span>
+      <h2>下载知页</h2>
+      <p>选择你的设备，点击按钮即可下载安装包。下载不需要注册，也不需要 GitHub 账号。</p>
+    </section>
+
+    <section class="cards" aria-label="选择设备">
+      <article class="card" data-os="android">
+        <span class="recommend">你的设备</span>
+        <div class="os">Android</div>
+        <h3>安卓版</h3>
+        <p class="meta">APK · 约 47.5 MB · Android 7.0 及以上（64 位 ARM）</p>
+        <a class="button" href="https://github.com/Wa366/zhiye-download/releases/latest/download/zhiye-android.apk">下载安卓 APK <span class="arrow" aria-hidden="true">↓</span></a>
+        <details class="hint">
+          <summary>安装提示</summary>
+          <p>如系统提示不允许安装未知应用，请按提示为当前浏览器或文件管理器开启权限。资料保存在应用私有目录；卸载或清除数据会删除应用内资料，升级时请直接覆盖安装。</p>
+        </details>
+      </article>
+
+      <article class="card" data-os="windows">
+        <span class="recommend">你的设备</span>
+        <div class="os">Windows</div>
+        <h3>Windows 版</h3>
+        <p class="meta">安装版约 43.9 MB · 免安装版约 54.7 MB · 64 位</p>
+        <a class="button" href="https://github.com/Wa366/zhiye-download/releases/latest/download/zhiye-windows-setup.exe">下载 Windows 安装版 <span class="arrow" aria-hidden="true">↓</span></a>
+        <p class="portable">或下载 <a href="https://github.com/Wa366/zhiye-download/releases/latest/download/zhiye-windows-portable.zip">免安装版 ZIP</a>，解压后运行 知页\知页.exe。</p>
+        <details class="hint">
+          <summary>安装提示</summary>
+          <p>安装包和程序没有数字签名；如果 SmartScreen 提示“Windows 已保护你的电脑”，请先核对文件来源，再决定是否点击“更多信息”并继续。安装版按当前用户安装，数据默认保存在 %LOCALAPPDATA%\Zhiye。</p>
+        </details>
+      </article>
+    </section>
+
+    <section class="notes" aria-label="使用说明">
+      <div class="note">
+        <h3>资料都在本机</h3>
+        <p>资料、批注、题目、对话和 API Key 保存在自己的设备上。使用翻译、AI 出题、联网搜题和情景对话时需要联网，并在软件内填写自己的 API Key；阅读、批注、签批和本地挖空出题可离线使用。</p>
+      </div>
+      <div class="note">
+        <h3>关于这个页面</h3>
+        <p>本页面只负责提供安装包下载；源代码不在此下载仓库中。按钮始终指向最新版本，如果无法连接，请稍后重试。</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>知页 · <span class="version-label">最新版</span></span>
+      <span><a href="https://github.com/Wa366/zhiye-download/releases/latest">版本说明与 SHA256 校验值</a></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var os = /Android/i.test(ua) ? "android" : (/Windows/i.test(ua) ? "windows" : "");
+      if (os) {
+        var card = document.querySelector('.card[data-os="' + os + '"]');
+        if (card) card.classList.add("recommended");
+      }
+      fetch("https://api.github.com/repos/Wa366/zhiye-download/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (r) {
+          if (r && r.tag_name) {
+            var v = "版本 " + String(r.tag_name).replace(/^v/i, "");
+            var labels = document.querySelectorAll(".version-label");
+            for (var i = 0; i < labels.length; i++) labels[i].textContent = v;
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
