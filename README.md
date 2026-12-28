@@ -2,6 +2,16 @@
 
 本仓库只发布知页复习软件的安装包，不包含源代码。下载不需要 GitHub 账号。
 
+## 作者声明
+
+知页由任君言制作并维护，抖音号 91494020253。
+
+- 官方下载网站：https://wa366.github.io/zhiye-download/
+- 源码仓库：https://github.com/Wa366/zhiye
+- 下载仓库：https://github.com/Wa366/zhiye-download
+
+请优先通过官方下载网站获取安装包和版本更新。
+
 ## 直接下载
 
 | 平台 | 文件 | 大小 | 下载 |
